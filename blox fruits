@@ -18,18 +18,18 @@ getgenv().Key = "be82282f1c3567cd59e5ef21"
         },
         ["White Screen"] = false,
         ["Lock Fps"] = {
-            ["Enabled"] = false,
-            ["FPS"] = 20,
+            ["Enabled"] = true,
+            ["FPS"] = 30,
         },
         ["Get Items"] = {
             ["Saber"] = true,
             ["Godhuman"] =  true,
-            ["Skull Guitar"] = true,
-            ["Mirror Fractal"] = true,
-            ["Cursed Dual Katana"] = true,
-            ["Upgrade Race V2-V3"] = true,
-            ["Auto Pull Lever"] = true,
-            ["Shark Anchor"] = true, --- if have cdk,sg,godhuman
+            ["Skull Guitar"] = false,
+            ["Mirror Fractal"] = false,
+            ["Cursed Dual Katana"] = false,
+            ["Upgrade Race V2-V3"] = false,
+            ["Auto Pull Lever"] = false,
+            ["Shark Anchor"] = false, --- if have cdk,sg,godhuman
         },
         ["Get Rare Items"] = {
             ["Rengoku"] = false,
@@ -45,15 +45,15 @@ getgenv().Key = "be82282f1c3567cd59e5ef21"
             ["Enabled"] = false,
             ["Text"] = "",
         },
-        ["Auto Summon Rip Indra"] = true, --- auto buy haki and craft haki legendary 
+        ["Auto Summon Rip Indra"] = false, --- auto buy haki and craft haki legendary 
         ["Select Hop"] = { -- 70% will have it
-            ["Hop Server If Have Player Near"] = false, 
-            ["Hop Find Rip Indra Get Valkyrie Helm or Get Tushita"] = true, 
+            ["Hop Server If Have Player Near"] = true, 
+            ["Hop Find Rip Indra Get Valkyrie Helm or Get Tushita"] = false, 
             ["Hop Find Dough King Get Mirror Fractal"] = false,
-            ["Hop Find Raids Castle [CDK]"] = true,
-            ["Hop Find Cake Queen [CDK]"] = true,
-            ["Hop Find Soul Reaper [CDK]"] = true,
-            ["Hop Find Darkbeard [SG]"] = true,
+            ["Hop Find Raids Castle [CDK]"] = false,
+            ["Hop Find Cake Queen [CDK]"] = false,
+            ["Hop Find Soul Reaper [CDK]"] = false,
+            ["Hop Find Darkbeard [SG]"] = false,
             ["Hop Find Mirage [ Pull Lever ]"] = false,
         },
         ["Farm Mastery"] = {
@@ -72,8 +72,8 @@ getgenv().Key = "be82282f1c3567cd59e5ef21"
         },
         ["Lock Fruit"] = {},
         ["Webhook"] = {
-            ["Enabled"] =true,
-            ["WebhookUrl"] = "https://discord.com/api/webhooks/1421163729730539602/n25rP0I5sfplJkcu50wPRfmpsyhMciWvOYzvcbEftJzqfmlFozfTN8Cahx5ogkZpC3GZ",
+            ["Enabled"] = false,
+            ["WebhookUrl"] = "",
         }
     }
 loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaCat-kaitunBF.lua"))()
